@@ -93,7 +93,7 @@ app.patch("/houses/:id", async (req, res) => {
     res.status(500).send({ message: "Update failed", error });
   }
 });
-// delete
+// deletee
   app.delete("/houses/:id", async (req, res) => {
       const id = req.params.id;
       const query = { _id: new ObjectId(id) };
